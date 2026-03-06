@@ -1,0 +1,2 @@
+.loader { display: flex; flex-direction: column; align-items: center; gap: 1rem; padding: 3rem; }
+.skeleton { height: 60px; background: var(--surface); border-radius: var(--radius); }
