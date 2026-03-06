@@ -1,0 +1,5 @@
+.toast-container { position: fixed; top: 1rem; right: 1rem; z-index: 2000; }
+.toast { padding: 1rem; border-radius: var(--radius); color: white; margin-bottom: 0.5rem; }
+.toast-info { background: var(--primary); }
+.toast-success { background: var(--accent); }
+.toast-error { background: #FF4444; }
