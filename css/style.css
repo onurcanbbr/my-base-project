@@ -1,0 +1,4 @@
+body { background: var(--bg); color: var(--text); }
+header { padding: 2rem; text-align: center; border-bottom: 1px solid var(--border); }
+h1 { font-size: 2rem; }
+main { max-width: 1200px; margin: 0 auto; padding: 2rem; }
