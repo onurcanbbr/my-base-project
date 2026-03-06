@@ -1,0 +1,5 @@
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.5rem; margin-bottom: 1rem; }
+.card:hover { transform: translateY(-2px); }
+.btn { background: var(--primary); color: white; border: none; padding: 0.75rem 1.5rem; border-radius: var(--radius); cursor: pointer; }
+.btn:hover { opacity: 0.9; }
+.input { background: var(--surface); border: 1px solid var(--border); color: var(--text); padding: 0.75rem; border-radius: var(--radius); width: 100%; }
